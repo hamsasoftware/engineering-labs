@@ -1,0 +1,11 @@
+sample,policy,red,any_error_removed,failed_jobs_removed,lost,delayed,median_delayed_s,max_s
+all_pairs,drop_target,228,83,83,1,58,195.5,431
+all_pairs,drop_slow,228,6,13,0,0,0,0
+all_pairs,drop_fast,228,168,337,63,1,57,57
+all_pairs,drop_matrix,228,169,350,63,1,57,57
+all_pairs,rank_four,228,36,43,0,3,94,143
+holdout,drop_target,55,18,18,0,12,207.0,332
+holdout,drop_slow,55,3,4,0,0,0,0
+holdout,drop_fast,55,33,69,10,0,0,0
+holdout,drop_matrix,55,34,73,10,0,0,0
+holdout,rank_four,55,8,9,0,0,0,0

@@ -1,0 +1,219 @@
+{
+  "index": 2050,
+  "workflow": {
+    "success": 1040,
+    "failure": 615,
+    "cancelled": 359,
+    "rerun": 26,
+    "action_required": 10
+  },
+  "distinct": 1457,
+  "screen": {
+    "paired": 909,
+    "no job rows": 189,
+    "cancelled or unresolved job": 37,
+    "matrix alone": 57,
+    "different matrix": 8
+  },
+  "empty_outcomes": {
+    "failure": 189
+  },
+  "phase": {
+    "train": 532,
+    "reserved": 48,
+    "eval": 329
+  },
+  "marked_pairs": 805,
+  "paired_pr": 365,
+  "unique_eval_pr": 161,
+  "unlinked_eval": 0,
+  "partition": {
+    "clean": 274,
+    "other failure retained": 35,
+    "matrix only": 10,
+    "both alone": 10
+  },
+  "byday": {
+    "2026-12-08": {
+      "n": 31,
+      "red": 6,
+      "branches": 21,
+      "miss": 2,
+      "miss_branches": 2,
+      "lost_pct": 33.333,
+      "all_pct": 6.452,
+      "work_s": 266893,
+      "saved_s": 124447,
+      "saved_pct": 46.628,
+      "median_green_delta": 0,
+      "p90_green_delta": 100,
+      "green_improved": 10,
+      "green": 25
+    },
+    "2026-12-09": {
+      "n": 48,
+      "red": 4,
+      "branches": 27,
+      "miss": 0,
+      "miss_branches": 0,
+      "lost_pct": 0.0,
+      "all_pct": 0.0,
+      "work_s": 422464,
+      "saved_s": 194208,
+      "saved_pct": 45.97,
+      "median_green_delta": 0.0,
+      "p90_green_delta": 45,
+      "green_improved": 11,
+      "green": 44
+    },
+    "2026-12-10": {
+      "n": 51,
+      "red": 11,
+      "branches": 30,
+      "miss": 2,
+      "miss_branches": 2,
+      "lost_pct": 18.182,
+      "all_pct": 3.922,
+      "work_s": 445932,
+      "saved_s": 206341,
+      "saved_pct": 46.272,
+      "median_green_delta": 0.0,
+      "p90_green_delta": 85,
+      "green_improved": 13,
+      "green": 40
+    },
+    "2026-12-11": {
+      "n": 67,
+      "red": 22,
+      "branches": 30,
+      "miss": 0,
+      "miss_branches": 0,
+      "lost_pct": 0.0,
+      "all_pct": 0.0,
+      "work_s": 626125,
+      "saved_s": 274254,
+      "saved_pct": 43.802,
+      "median_green_delta": 0,
+      "p90_green_delta": 37,
+      "green_improved": 9,
+      "green": 45
+    },
+    "2026-12-12": {
+      "n": 93,
+      "red": 6,
+      "branches": 49,
+      "miss": 5,
+      "miss_branches": 4,
+      "lost_pct": 83.333,
+      "all_pct": 5.376,
+      "work_s": 855852,
+      "saved_s": 384885,
+      "saved_pct": 44.971,
+      "median_green_delta": 0,
+      "p90_green_delta": 99,
+      "green_improved": 25,
+      "green": 87
+    },
+    "2026-12-13": {
+      "n": 39,
+      "red": 6,
+      "branches": 16,
+      "miss": 1,
+      "miss_branches": 1,
+      "lost_pct": 16.667,
+      "all_pct": 2.564,
+      "work_s": 366012,
+      "saved_s": 163042,
+      "saved_pct": 44.546,
+      "median_green_delta": 0,
+      "p90_green_delta": 12,
+      "green_improved": 6,
+      "green": 33
+    }
+  },
+  "stop_after": {
+    "0": 6.059,
+    "30": 5.841,
+    "60": 5.562,
+    "120": 4.504
+  },
+  "resample": {
+    "drop_target": {
+      "lost_all_pct": [
+        0.0,
+        0.0
+      ],
+      "saved_pct": [
+        2.18,
+        2.451
+      ]
+    },
+    "drop_slow": {
+      "lost_all_pct": [
+        0.0,
+        0.0
+      ],
+      "saved_pct": [
+        11.885,
+        12.14
+      ]
+    },
+    "drop_fast": {
+      "lost_all_pct": [
+        1.22,
+        5.12
+      ],
+      "saved_pct": [
+        32.865,
+        33.437
+      ]
+    },
+    "drop_matrix": {
+      "lost_all_pct": [
+        1.22,
+        5.12
+      ],
+      "saved_pct": [
+        44.795,
+        45.54
+      ]
+    },
+    "rank_four": {
+      "lost_all_pct": [
+        0.0,
+        0.0
+      ],
+      "saved_pct": [
+        11.94,
+        12.2
+      ]
+    }
+  },
+  "break_even": {
+    "1": {
+      "required_cut": 0.0,
+      "max_lost_probability": 0.001,
+      "zero_loss_n": 2995
+    },
+    "1.25": {
+      "required_cut": 20.0,
+      "max_lost_probability": 0.0008,
+      "zero_loss_n": 3744
+    },
+    "1.5": {
+      "required_cut": 33.333,
+      "max_lost_probability": 0.0006666666666666666,
+      "zero_loss_n": 4493
+    },
+    "2": {
+      "required_cut": 50.0,
+      "max_lost_probability": 0.0005,
+      "zero_loss_n": 5990
+    },
+    "3": {
+      "required_cut": 66.667,
+      "max_lost_probability": 0.0003333333333333333,
+      "zero_loss_n": 8986
+    }
+  }
+}
