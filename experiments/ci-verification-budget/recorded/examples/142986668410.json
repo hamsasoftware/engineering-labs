@@ -1,0 +1,8 @@
+{
+ "id": "142986668410",
+ "bytes": 15461491,
+ "digest": "c310b22530ca0392dcf4821836fbe789f0f66b4e0376dbdc2eeb7395a62a4e90",
+ "test_names": [
+  "TestCursorAndKiroWorkflowsOptIntoVendorDomains"
+ ]
+}

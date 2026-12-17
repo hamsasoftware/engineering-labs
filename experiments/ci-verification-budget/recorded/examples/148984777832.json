@@ -1,0 +1,8 @@
+{
+ "id": "148984777832",
+ "bytes": 18999751,
+ "digest": "748bb586ad0045f3cd6e6527d98a11af910321c52e5bd664338ef4a28b2a4007",
+ "test_names": [
+  "TestNoRawOctalPermissionLiteralsInOSCalls"
+ ]
+}

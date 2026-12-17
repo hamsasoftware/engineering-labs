@@ -1,0 +1,17 @@
+name,unique,seconds,per_hour
+Slow unit tests (Repository sweeps),0,143779,0.0
+Slow unit tests (Workflow readers),0,137666,0.0
+Fast unit tests (E-G),0,122701,0.0
+Slow unit tests (Azure runtime),0,122394,0.0
+"Slow unit tests (CLI, parser and workqueue)",0,119070,0.0
+Fast unit tests (W-Z and other),0,105857,0.0
+Fast unit tests (U-V),0,105527,0.0
+Fast unit tests (N-R),1,140442,0.02563335754261546
+Fast unit tests (B),1,104940,0.03430531732418525
+Fast unit tests (K-M),2,120253,0.05987376614304841
+Fast unit tests (D),2,110314,0.06526823431296118
+Fast unit tests (T),2,102481,0.07025692567402739
+Fast unit tests (S),6,121402,0.1779212863050032
+Fast unit tests (C),10,195148,0.18447537253776622
+Fast unit tests (H-J),7,111448,0.2261144210752997
+Fast unit tests (A),11,167800,0.2359952324195471
